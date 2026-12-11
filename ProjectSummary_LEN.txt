@@ -1,0 +1,28 @@
+# Project Summary
+
+**Group Name:**  
+-LEN
+**Group Members:**  
+-Luis Nestares, Elvin Fragata, Ne Nanda
+
+## 1. Project Goal
+What question were you trying to answer or problem were you trying to solve?
+-Can we predict a League of Legends Player's rank based on in-game statistics?
+## 2. Dataset
+- **Dataset Name/Source:** Kaggle Excel sheet
+- **Number of Samples:** 8,585 players
+- **What information does the dataset contain?** Kills, deaths, assits, CS, gold, damage given, damage taken, vision score, win rate, lane assignment
+
+## 3. Methods
+Which machine learning methods did you use?
+
+- **Method 1:** kNN
+- **Method 2:** Neural Network
+
+## 4. Results
+What were your main results? Which method performed better?
+-Our main results were that both methods performed better than just predicting the majority baseline. Neural Network performed better.
+
+## 5. Conclusion
+What did you learn from this project? What is one takeaway?
+-One thing we learned from this project was that statistics carry a real but limited predictive measure for a League of Legends player's rank. One takeaway is that the model chosen matters, but the features and data matter more. To achieve greater accuracy, features to consider would include objective control or having more games per players.
